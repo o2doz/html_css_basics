@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+}
+
+.cv {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+h2 {
+  color: #34495e;
+}
+
+a {
+  color: #2980b9;
+}
+
+a:hover {
+  color: #e74c3c;
+}
+
+.competences {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.competence {
+  background-color: #eaf0f7;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
